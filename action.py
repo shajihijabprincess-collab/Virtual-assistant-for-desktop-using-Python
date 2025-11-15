@@ -123,7 +123,7 @@ def Action(data):
         
     if "id proof" in user_data or "open my id proof"in user_data:
        import os
-       file_path = r"C:\Users\moham\Downloads\Aadhar Card.scan.pdf"
+       file_path = r"********"
        try:
            os.startfile(file_path)
            #text_to_speech.text_to_speech("Sure mam, opening your Aadhaar card.")
@@ -136,7 +136,7 @@ def Action(data):
 
     if "student id card" in user_data:
         import os
-        file_path = r"C:\\Users\\moham\\Downloads\\studentIdCard (1).pdf"
+        file_path = r"*********"
         try:
             os.startfile(file_path)
             #text_to_speech.text_to_speech("Sure mam, opening your student ID card.")
@@ -179,7 +179,7 @@ def Action(data):
 
     elif "student portal" in user_data:
         import webbrowser
-        url = "https://sp.srmist.edu.in/srmiststudentportal/students/template/HRDSystem.jsp#!"
+        url = "*******"
         webbrowser.open(url)
         #text_to_speech.text_to_speech("Sure mam, Opening the student portal for you")
         text_to_speech_display("Sure mam, Opening the student portal for you")
@@ -287,7 +287,7 @@ def Action(data):
             text_to_speech.text_to_speech("Please provide both the file name and content, mam.")
             return "Incomplete write command."
         filename, text_to_write = parts[0].strip("\"' "), parts[1]
-        file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+        file_path = fr"*******"
         print("DEBUG: Writing to file path:", file_path)
         print("DEBUG: Writing content:", text_to_write)
         print("DEBUG: Current working directory:", os.getcwd())
@@ -300,7 +300,7 @@ def Action(data):
     import os
     if Action.awaiting_filename_for_create:
         filename = user_data.strip("\"' ")
-        file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+        file_path = fr"*******"
         result_create = create_file(file_path)
         os.startfile(file_path)
         #text_to_speech.text_to_speech("File successfully created, mam.")
@@ -311,7 +311,7 @@ def Action(data):
     import os 
     if Action.awaiting_filename_for_open:
         filename = user_data.strip("\"' ")
-        file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+        file_path = fr"*******"
         content = open_file(file_path)
         os.startfile(file_path)
         #text_to_speech.text_to_speech(f"Opened file {filename} successfully, mam.")
@@ -322,7 +322,7 @@ def Action(data):
     import os
     if Action.awaiting_filename_for_delete:
         filename = user_data.strip("\"' ")
-        file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+        file_path = fr"*********"
         result_delete = delete_file(file_path)
         #text_to_speech.text_to_speech(result_delete)
         text_to_speech_display(result_delete)
@@ -337,7 +337,7 @@ def Action(data):
             Action.awaiting_filename_for_create = True
             return "Waiting for filename to create."
         filename = parts[1].strip("\"' ")
-        file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+        file_path = fr"*********"
         result_create = create_file(file_path)
         os.startfile(file_path)
         #text_to_speech.text_to_speech("File successfully created, mam.")
@@ -348,7 +348,7 @@ def Action(data):
         import os
         rest = user_data[len("display"):].strip()
         filename = rest.strip("\"' ")
-        file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+        file_path = fr"*********"
         result = open_file(file_path)
         print("DEBUG:", result)
        # text_to_speech.text_to_speech(result)
@@ -358,7 +358,7 @@ def Action(data):
     if "read" in user_data:
        rest = user_data[len("read"):].strip()
        filename = rest.strip("\"' ")
-       file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+       file_path = fr"*********"
        content = read_file(file_path)
       # text_to_speech.text_to_speech(content)
        text_to_speech_display(content)
@@ -375,7 +375,7 @@ def Action(data):
     
         filename = parts[0].strip("\"' ")
         text_to_write = parts[1]
-        file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+        file_path = fr"********"
     
         result = write_file(text_to_write, file_path)
         #text_to_speech.text_to_speech(result)
@@ -393,7 +393,7 @@ def Action(data):
 
       filename = parts[0].strip("\"' ")
       text_to_append = parts[1]
-      file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+      file_path = fr"*********"
 
       result = append_file(text_to_append, file_path)
       #text_to_speech.text_to_speech(result)
@@ -408,14 +408,14 @@ def Action(data):
             Action.awaiting_filename_for_delete = True
             return "Waiting for filename to delete."
         filename = parts[1].strip("\"' ")
-        file_path = fr"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\{filename}"
+        file_path = fr"***********"
         result_delete = delete_file(file_path)
         #text_to_speech.text_to_speech(result_delete)
         text_to_speech_display(result_delete)
         return result_delete
     
     if "image" in user_data:
-        image_path = r"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\AI Assistant Image.png"
+        image_path = r"*********"
         result = image_doc(image_path)
         #text_to_speech.text_to_speech(result)         # speak as usual  
         text_to_speech_display(result)                 # display text in console or GUI
@@ -438,3 +438,4 @@ def Action(data):
        return "Sorry, I didn't understand that. Can you please repeat?"
 
     
+
