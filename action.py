@@ -110,7 +110,7 @@ def Action(data):
     
     if "resume" in user_data:
         import os
-        file_path = r"C:\Users\moham\Downloads\ShamreenS_resume.docx"
+        file_path = r"C:*************"
         try:
             os.startfile(file_path)
             #text_to_speech.text_to_speech("sure mam, Opening your resume.")
@@ -436,4 +436,5 @@ def Action(data):
        #text_to_speech.text_to_speech("Sorry, I didn't understand that. Can you please repeat?")
        text_to_speech_display("Sorry, I didn't understand that. Can you please repeat?")
        return "Sorry, I didn't understand that. Can you please repeat?"
+
     
