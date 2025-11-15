@@ -54,7 +54,7 @@ def command_handler(command_text):
             return True
     # Open specific files
     if "open my student id card" in command_text:
-        open_file(r"C:\\Users\\moham\\Downloads\\studentIdCard (1).pdf")
+        open_file(r"************")
         return True
     if "stop the mail" in command_text or "stop" in command_text:
         stop_mail_notifications()
@@ -112,3 +112,4 @@ def process_and_respond():
 
 if __name__ == "__main__":
     process_and_respond()
+
