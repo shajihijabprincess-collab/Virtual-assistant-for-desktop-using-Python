@@ -1,7 +1,7 @@
 import os
 from PIL import Image
 
-DEFAULT_FILE = r"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\AI assistant.txt"
+DEFAULT_FILE = r"********"
 new_file = r"*******"
 
 def create_file(filename=new_file):
@@ -79,5 +79,6 @@ def image_doc(image_path):
         return "Image opened successfully."
     except Exception as e:
         return f"Failed to open image: {str(e)}"
+
 
 
