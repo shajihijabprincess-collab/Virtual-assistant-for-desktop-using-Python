@@ -121,10 +121,10 @@ def translate():
         Text.insert("end", f"BOT<---Translation error: {str(e)}\n")
 
 def send_mail_from_gui():
-    sender =  "ss3908@srmist.edu.in"     
-    password = " "      
+    sender =  "*********"     
+    password = "********"      
     
-    receiver = "shaji.hijabprincess@gmail.com"  
+    receiver = "*********"  
     
     subject = "for testing gmail AI"
     body = "hai mam, how are you?  i am your vitrual assistant"
@@ -231,9 +231,9 @@ Text_label = Label(Frame, text="AI Assistant", font=("comic sans ms", 14, "bold"
 Text_label.grid(row=0, column=0, padx=20, pady=10)
 
 #image
-image = ImageTk.PhotoImage(PilImage.open(r"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\AI Assistant Image.png"))
+image = ImageTk.PhotoImage(PilImage.open(r"***********"))
 
-#image = ImageTk.PhotoImage(Image.open(r"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\AI Assistant Image.png"))
+#image = ImageTk.PhotoImage(Image.open(r"*********"))
 image_lables= Label(Frame, image=image)
 image_lables.grid(row=1, column= 0, pady=20)
 
@@ -290,3 +290,4 @@ if __name__ == "__main__":
         traceback.print_exc()
         # Optional: keep window open or pause to read error
         input("Press Enter to exit...")
+
