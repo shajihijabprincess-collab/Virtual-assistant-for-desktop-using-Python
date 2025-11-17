@@ -17,7 +17,7 @@ def get_gmail_service():
             creds.refresh(Request())
         else:
             flow = InstalledAppFlow.from_client_secrets_file
-            (r"C:\Users\moham\Desktop\VITRUAL ASSISTANT FOR DESKTOP USING PYTHON\credentials.json.json", SCOPES)
+            (r"*********", SCOPES)
             creds = flow.run_local_server(port=0)
         with open('token.pickle', 'wb') as token:
             pickle.dump(creds, token)
@@ -66,4 +66,5 @@ def notify_new_mails():
                 notified_mail_ids.add(msg['id'])
     except Exception as e:
         print(f"Error in notify_new_mails: {e}")
+
            
